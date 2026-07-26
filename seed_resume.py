@@ -17,30 +17,30 @@ resume_chunks = [
         "title": "Professional Summary",
         "content": (
             "Full-stack software developer with hands-on experience designing, developing, and deploying "
-            "applications across JavaScript, React, Python, and Node.js. Currently building Rubric, a "
+            "applications across JavaScript, TypeScript, React, Python, and Node.js. Currently building Rubric, a "
             "Python/OpenAI API tool demonstrating applied AI engineering across serverless compute, structured "
             "data extraction, and document retrieval. Integrates AI development tools (Claude Code, Cursor) as "
             "a primary engineering workflow across architecture, debugging, and rapid prototyping. Quick to pick "
             "up new languages and frameworks. US Citizen with ability to obtain and maintain a Public Trust clearance."
         ),
-        "skills": ["Python", "JavaScript", "React", "Node.js", "OpenAI API", "serverless", "AI-assisted development"]
+        "skills": ["Python", "JavaScript", "TypeScript", "React", "Node.js", "OpenAI API", "serverless", "AI-assisted development"]
     },
     {
         "type": "skills",
         "title": "Technical Skills",
         "content": (
-            "Languages & Frameworks: JavaScript, React, Node.js, Python, HTML5, CSS3, Tailwind, SQL. "
+            "Languages & Frameworks: JavaScript, TypeScript, React, Node.js, Python, HTML5, CSS3, Tailwind, SQL. "
             "Databases: MS SQL Server, PostgreSQL, Supabase, MongoDB. "
-            "Cloud & Deployment: Netlify, Vercel, AWS Lambda, API Gateway, Google Cloud Platform, Heroku, serverless functions. "
+            "Cloud & Deployment: Netlify, Vercel, AWS, AWS Lambda, API Gateway, Google Cloud Platform, Heroku, serverless functions. "
             "Tools & Workflow: Git/GitHub, VS Code, Agile/Scrum, RESTful APIs, JSON, CI/CD Pipelines. "
             "Generative AI: Hands-on experience building with OpenAI API (function-calling, chat completions), "
             "Claude, Cursor, GitHub Copilot, V0. Applying AI-assisted workflows across architecture design, "
             "debugging, and rapid prototyping to accelerate delivery."
         ),
         "skills": [
-            "JavaScript", "React", "Node.js", "Python", "HTML5", "CSS3", "Tailwind", "SQL",
+            "JavaScript", "TypeScript", "React", "Node.js", "Python", "HTML5", "CSS3", "Tailwind", "SQL",
             "PostgreSQL", "MS SQL Server", "Supabase", "MongoDB",
-            "AWS Lambda", "API Gateway", "Netlify", "Vercel", "GCP", "Heroku", "serverless",
+            "AWS", "AWS Lambda", "API Gateway", "Netlify", "Vercel", "GCP", "Heroku", "serverless",
             "Git", "GitHub", "Agile", "Scrum", "REST APIs", "JSON", "CI/CD",
             "OpenAI API", "function-calling", "Claude", "Cursor", "GitHub Copilot"
         ]
@@ -49,16 +49,19 @@ resume_chunks = [
         "type": "project",
         "title": "Rubric – Job-Fit Analyzer",
         "content": (
-            "Building a full-stack job-fit analysis tool in Python that extracts structured requirements from a "
+            "Built and deployed a full-stack job-fit analysis tool that extracts structured requirements from a "
             "job posting using OpenAI function-calling, retrieves resume content from a MongoDB knowledge base, "
-            "and generates a structured gap and fit report. Spans a Python serverless backend on AWS Lambda, "
-            "a MongoDB Atlas document retrieval layer, and a planned Next.js frontend deployed on Vercel. "
+            "and generates a structured gap and fit report. Backend is a modular Python service on AWS Lambda. "
+            "Frontend is Next.js with TypeScript deployed on Vercel, behind a server-side proxy route that "
+            "eliminates CORS without exposing Lambda to the client. "
             "Uses OpenAI function-calling to return validated JSON output from unstructured job postings. "
-            "Designed the MongoDB Atlas knowledge base to store resume content as retrievable chunks for RAG-based retrieval."
+            "Designed the MongoDB Atlas knowledge base to store resume content as retrievable chunks for RAG-based retrieval. "
+            "Maintained a structured PR-based development workflow on GitHub, with feature branches merged to main "
+            "through pull requests across all development iterations."
         ),
         "skills": [
-            "Python", "OpenAI API", "function-calling", "MongoDB Atlas", "AWS Lambda", "serverless",
-            "Next.js", "Vercel", "RAG", "document retrieval", "JSON", "API Gateway"
+            "Python", "TypeScript", "OpenAI API", "function-calling", "MongoDB Atlas", "AWS", "AWS Lambda",
+            "serverless", "Next.js", "Vercel", "RAG", "document retrieval", "JSON", "API Gateway"
         ]
     },
     {
@@ -68,6 +71,7 @@ resume_chunks = [
             "Independently designed and developed a full-stack asset tracking application in React and PostgreSQL "
             "to manage 15,000+ county IT assets with a normalized relational schema, full CRUD operations, "
             "client-side validation, and pre-flight duplicate detection. "
+            "Maintained a PR-based Git workflow with feature branches and pull requests throughout the development lifecycle. "
             "Implemented Row Level Security policies and database-level constraints to enforce access control "
             "and data governance independent of application logic. "
             "Participated in cross-functional Agile workflows across warehouse, NOC, software, and operations teams. "
